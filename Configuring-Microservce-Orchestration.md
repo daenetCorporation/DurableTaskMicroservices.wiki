@@ -1,4 +1,4 @@
-One of powerful features of DTF Microservices is loading of the microservice (DTF orchestration) from configuration. The configuration contains in general following information:
+One of powerful features of DTF Microservices if loading of the microservice (DTF orchestration) from configuration. The configuration contains in general following information:
 * ActivityQNames
 * OrchestrationQName
 * InputArgument
@@ -27,7 +27,7 @@ To create configuration you can use any editor. However, sometimes creating of s
 
 First of all, create a method, which fully creates the microservice instance by code. Here is one example: 
 
-```csharp
+```charp
 private static Microservice getMicroService()
         {
             return new Microservice()
@@ -62,4 +62,37 @@ After all, you will have to serialize this instance to file, which is the needed
                 ser.WriteObject(writer, (Microservice)svc);
         }
    }
+
+ private static Type[] loadKnownTypes()
+        {
+            List<Type> types = new List<Type>();
+
+            string[] patterns = new string[] { "*.dll", "*.exe" };
+
+            foreach (var pattern in patterns)
+            {
+                Assembly asm = typeof(UtilsTests).Assembly;
+
+                foreach (var type in asm.GetTypes())
+                {
+                    if (type.GetCustomAttributes(typeof(DataContractAttribute)).Count() > 0)
+                    {
+                        types.Add(type);
+                        Trace.WriteLine(type);
+                    }
+                }
+            }
+
+            return types.ToArray();
+        }
+```
+At the end, you will need a method, which invokes your methods **getMicroService** and **xmlSerializeService**.
+
+```csharp
+ public void SerializeXmlConfig(string fileName)
+ {
+            Microservice service = getMicroService();
+
+            xmlSerializeService(service, GetPathForFile(fileName));
+ }
 ```
