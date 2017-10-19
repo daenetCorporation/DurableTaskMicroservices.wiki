@@ -27,12 +27,12 @@ To create configuration you can use any editor. However, sometimes creating of s
 
 First of all, create a method, which fully creates the microservice instance by code. Here is one example: 
 
-```charp
-private static Microservice getMicroService()
+```csharp
+ private static Microservice getMicroService()
         {
             return new Microservice()
             {
-                InputArgument = ``new TestOrchestrationInput()
+                InputArgument = new TestOrchestrationInput()
                 {
                     Counter = 3,
                     Delay = 1000,
