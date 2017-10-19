@@ -17,7 +17,7 @@ Thread.Sleep(int.MaxValue);
 
 To run this example, you will need some sort of configuration. Right now, configuration consists of two parts. *First* configuration part is the configuration of the microservice itself, which is described in this [article](https://github.com/daenetCorporation/DurableTaskMicroservices/wiki/Configuring-Microservice-Orchestration) 
 
-*second* part of configuration is related to host. It contains configuration for Service Bus, Storage Account and TaskHub name.
+*Second* part of configuration is related to host. It contains configuration for Service Bus, Storage Account and TaskHub name.
 
  ```xml
 <configuration>
