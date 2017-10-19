@@ -29,7 +29,7 @@ First of all, create a method, which fully creates the microservice instance by 
 
 ```csharp
  private static Microservice getMicroService()
-        {
+ {
             return new Microservice()
             {
                 InputArgument = new TestOrchestrationInput()
@@ -46,7 +46,7 @@ First of all, create a method, which fully creates the microservice instance by 
                     typeof(Task2).AssemblyQualifiedName,
                 },
             };
-        }
+  }
 ```
  
 After all, you will have to serialize this instance to file, which is the needed configuration. Following code shows how to do this:
@@ -64,7 +64,7 @@ After all, you will have to serialize this instance to file, which is the needed
    }
 
  private static Type[] loadKnownTypes()
-        {
+ {
             List<Type> types = new List<Type>();
 
             string[] patterns = new string[] { "*.dll", "*.exe" };
@@ -84,7 +84,7 @@ After all, you will have to serialize this instance to file, which is the needed
             }
 
             return types.ToArray();
-        }
+}
 ```
 At the end, you will need a method, which invokes your methods **getMicroService** and **xmlSerializeService**.
 
