@@ -1,4 +1,4 @@
-One of powerful features of DTF Microservices if loading of the microservice (DTF orchestration) from configuration. The configuration contains in general following information:
+One of powerful features of DTF Microservices is loading of the microservice (DTF orchestration) from configuration. The configuration contains in general following information:
 * ActivityQNames
 * OrchestrationQName
 * InputArgument
@@ -27,7 +27,7 @@ To create configuration you can use any editor. However, sometimes creating of s
 
 First of all, create a method, which fully creates the microservice instance by code. Here is one example: 
 
-```charp
+```csharp
 private static Microservice getMicroService()
         {
             return new Microservice()
