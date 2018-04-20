@@ -23,7 +23,7 @@ Following XML shows an example of the configuration, which loads our text orches
   <ServiceConfiguration i:nil="true" />
 </Microservice>
 ```
-To create configuration you can use any editor. However, sometimes creating of such configuration might be complex. If you want to simplify this, you can create this configuration automatically. In this case you will have to create a bit code.
+To create configuration you can use any editor. However, sometimes creating of such configuration might be complex. If you want to simplify this, you can create this configuration automatically. In this case you will have to write some code.
 
 First of all, create a method, which fully creates the microservice instance by code. Here is one example: 
 
