@@ -2,8 +2,18 @@
 - OrchestrationBase 100-199
 - TaskBase 200-299
 
+
+
 ````csharp
-public static class ServiceHost
+/// <summary>
+    /// All EventIds used in the DurableTaskMicroServices
+    /// </summary>
+    public static class EventIds
+    {
+        /// <summary>
+        /// EventIds used for ServiceHost.
+        /// </summary>
+        public static class ServiceHost
         {
             private const int Base = 1;
 
@@ -52,6 +62,9 @@ public static class ServiceHost
             public const int AssemblyLoadingFailed = Base + 7;
         }
 
+        /// <summary>
+        /// EventIds used for OrchestrationBase.
+        /// </summary>
         public static class OrchestrationBase
         {
             private const int Base = 100;
@@ -72,6 +85,9 @@ public static class ServiceHost
             public const int OrchestrationFailed = Base + 3;
         }
 
+        /// <summary>
+        /// EventIds used for TaskBase.
+        /// </summary>
         public static class TaskBase
         {
             private const int Base = 200;
