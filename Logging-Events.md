@@ -3,9 +3,7 @@
 - TaskBase 200-299
 
 ````csharp
-public static class EventIds
-    {
-        public static class ServiceHost
+public static class ServiceHost
         {
             private const int Base = 1;
 
@@ -58,8 +56,19 @@ public static class EventIds
         {
             private const int Base = 100;
 
+            /// <summary>
+            /// Logged in OrchestrationBase on Orchestration started.
+            /// </summary>
             public const int OrchestrationStarted = Base;
+
+            /// <summary>
+            /// Logged in OrchestrationBase on Orchestration ended.
+            /// </summary>
             public const int OrchestrationEnded = Base + 2;
+
+            /// <summary>
+            /// Logged in OrchestrationBase on Orchestration failed.
+            /// </summary>
             public const int OrchestrationFailed = Base + 3;
         }
 
@@ -67,8 +76,19 @@ public static class EventIds
         {
             private const int Base = 200;
 
+            /// <summary>
+            /// Logged in TaskBase on Task started.
+            /// </summary>
             public const int TaskStarted = Base;
+
+            /// <summary>
+            /// Logged in TaskBase on Task ended.
+            /// </summary>
             public const int TaskEnded = Base + 2;
+
+            /// <summary>
+            /// Logged in TaskBase on Task failed.
+            /// </summary>
             public const int TaskFailed = Base + 3;
         }
     }
