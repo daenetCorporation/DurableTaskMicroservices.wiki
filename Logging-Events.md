@@ -2,8 +2,6 @@
 - OrchestrationBase 100-199
 - TaskBase 200-299
 
-
-
 ````csharp
 /// <summary>
     /// All EventIds used in the DurableTaskMicroServices
